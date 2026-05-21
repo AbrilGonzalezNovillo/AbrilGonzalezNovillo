@@ -1,0 +1,59 @@
+<h1 align="center">Hey there! I'm Abril Gonzalez Novillo 👋</h1>
+
+<h3 align="center">Full Stack Developer passionate about building web applications</h3>
+
+---
+
+🚀 Currently expanding my knowledge in **Python, Data Analysis and Machine Learning**
+
+🤝 Collaborating on **Open Source projects**
+
+💡 Always eager to learn and take on new challenges
+
+---
+
+<h3 align="center">🛠 Tech Stack:</h3>
+
+<div align="center">
+
+[![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://www.w3schools.com/css/)
+[![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://www.w3schools.com/css/)
+[![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/)
+[![react](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)](https://redux.js.org/)
+[![node](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![mongo](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![sequalize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)](https://sequelize.org/)
+[![postgres](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+
+</div>
+
+---
+
+<h3 align="center">📧 Let's connect:</h3>
+
+<div align="center">
+
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abril-gonzalez-novillo-912b14339/)
+
+</div>
+
+---
+
+<h3 align="center">🌟 Tools & Methodologies</h3>
+
+<div align="center">
+
+[![image](https://img.shields.io/badge/Scrum-000000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://www.scrum.org/resources/what-scrum-module)
+[![image](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)](https://trello.com/)
+[![image](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://slack.com/)
+[![image](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
+
+</div>
+
+---
+
+<p align="center">
+Thanks for stopping by! Feel free to check out my repos and reach out if you'd like to collaborate.
+</p>
